@@ -29,4 +29,20 @@ class Router
     $path = preg_replace('#[/]{2,}#', '/', $path);
     return $path;
   }
+
+  public function dispatch(string $path, string $method)
+  {
+    $path = $this->normalizePath($path);
+    $method = strtoupper($_POST['_METHOD'] ?? $method);
+
+    foreach ($this->routes as $route) {
+      if (
+        !preg_match("#^{$route['regexPath']}$#", $path, $paramValues) ||
+        $route['method'] !== $method
+      ) {
+        continue;
+      }
+      echo 'Route matched';
+    }
+  }
 }
