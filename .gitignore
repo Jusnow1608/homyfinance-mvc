@@ -1,0 +1,9 @@
+database/
+.env
+.env.*
+!.env.example
+composer.phar
+/vendor/
+*.log
+Thumbs.db
+temp/

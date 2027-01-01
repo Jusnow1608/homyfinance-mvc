@@ -1,0 +1,12 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Config;
+
+final class Paths
+{
+    public const ROOT = __DIR__ . '/../../../';
+    public const SOURCE = __DIR__ . '/../../';
+    public const VIEW = __DIR__ . '/../views';
+}

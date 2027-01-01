@@ -1,0 +1,14 @@
+{
+    "name": "user/homyfinance",
+    "description": "Home budget application refactored to a custom MVC framework.",
+    "type": "project",
+    "require": {
+        "vlucas/phpdotenv": "^5.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "src/Framework/",
+            "App\\": "src/App/"
+        }
+    }
+}
